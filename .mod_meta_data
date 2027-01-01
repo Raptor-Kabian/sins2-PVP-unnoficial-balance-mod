@@ -1,0 +1,11 @@
+{
+    "compatibility_version": 2,
+    "display_name": "Unofficial PVP Balance Mod",
+    "display_version": "2.20.0",
+    "short_description": "Unofficial balance mod for the PVP community.",
+    "long_description": "Unofficial balance mod for the PVP community.",
+    "logos": {
+        "large_logo": "unofficial_balance_.png",
+        "small_logo": "unofficial_balance__small.png"
+    }
+}
