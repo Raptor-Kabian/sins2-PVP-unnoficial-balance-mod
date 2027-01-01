@@ -5,7 +5,7 @@
     "short_description": "Unofficial balance mod for the PVP community.",
     "long_description": "Unofficial balance mod for the PVP community.",
     "logos": {
-        "large_logo": "unofficial_balance_.png",
-        "small_logo": "unofficial_balance__small.png"
+        "large_logo": "unofficial_balance.jpg",
+        "small_logo": "unofficial_balance__small.jpg"
     }
 }
