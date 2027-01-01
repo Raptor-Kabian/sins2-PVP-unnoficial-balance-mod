@@ -2405,7 +2405,7 @@
             },
             {
                 "prerequisites": [
-                    ["advent_commerce_1"]
+                    ["advent_commerce_0"]
                 ],
                 "credits_income_rate": 0.0,
                 "credits_income_rate_per_population": 0.035,
