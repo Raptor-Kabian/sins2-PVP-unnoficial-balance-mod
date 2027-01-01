@@ -1,15 +1,15 @@
 {
     "version": 0,
     "domain": "military",
-    "tier": 3,
+    "tier": 2,
     "field": "military_ascension",
-    "field_coord": [6, 4],
-    "research_time": 360.0,
+    "field_coord": [5, 3],
+    "research_time": 270.0,
     "price":
     {
-        "credits": 1100.0,
-        "metal": 425.0,
-        "crystal": 900.0
+        "credits": 850.0,
+        "metal": 275.0,
+        "crystal": 650.0
     },
     "name": "advent_unlock_heavy_cruiser_research_subject_name",
     "name_uppercase": "advent_unlock_heavy_cruiser_research_subject_name_uppercase",
