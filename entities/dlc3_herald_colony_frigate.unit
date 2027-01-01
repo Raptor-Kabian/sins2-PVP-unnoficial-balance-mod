@@ -207,6 +207,8 @@
     "tags": [
         "frigate"
     ],
+	"is_loot_collector": true,
+    "capture_points": 2,
     "abilities": [
     {
         "abilities": [
