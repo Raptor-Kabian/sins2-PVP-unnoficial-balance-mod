@@ -22,6 +22,14 @@
                 "constraint_type": "has_shields"
             },
             {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_missing_shields",
+                    "percentage_missing_threshold": 0.9
+                }
+            },
+            { 
                 "constraint_type": "is_always_a_threat"
             }]
         }
@@ -41,7 +49,19 @@
                 "titan"
             ],
             "ownerships": [
-                "enemy"]
+                "enemy"],
+            "constraints": [
+            {
+                "constraint_type": "has_shields"
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_missing_shields",
+                    "percentage_missing_threshold": 0.9
+                }
+            }]
         }
     },
     {
@@ -73,7 +93,7 @@
         "action_value_id": "coil_shock_beam_charge_value",
         "action_value":
         {
-            "values": [3.0]
+            "values": [0.0]
         }
     },
     {
