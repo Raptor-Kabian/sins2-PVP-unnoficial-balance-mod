@@ -1087,8 +1087,9 @@
         "is_weapon_effects_destination": true,
         "hidden_by_prerequisites": [
             ["dlc3_herald_unlock_battle_capital_weapon"]
+        ]
     }],
     "action_effect_size": "medium_unit",
     "can_join_fleet": true,
-    "capture_points": 8
+    "capture_points": 7
 }
